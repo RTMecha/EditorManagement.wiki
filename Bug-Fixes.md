@@ -14,7 +14,8 @@ When zooming in / out within the Object Timeline it wouldn't move the position t
 
 * Prefab / Theme Naming Bug*
 
-Creating a prefab and trying to name it something would only allow letters and numbers but no spaces where as creating a theme and trying to name it would only allow first letters to be capitals and no numbers and other symbols. Both can now be named anything that is acceptable as a name. (Tecnically not a bug, just a misstep)
+Creating a prefab and trying to name it something would only allow letters and numbers but no spaces where as creating a theme and trying to name it would only allow first letters to be capitals and no numbers and other symbols. Both can now be named anything that is acceptable as a name.
+*Tecnically not a bug, just a misstep
 
 * Prefab Timeline Objects not Collalpse-able
 
