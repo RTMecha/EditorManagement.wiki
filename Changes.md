@@ -1,4 +1,4 @@
-# Editor Bug Fixes!
+# Editor Bug Fixes
 The Legacy editor has a few troublesome bugs and I've tried to fix most of them. Some include the following:
 * Selection Bug
 The bug is mostly caused by applying and expanding prefabs as a result of the objects' data not technically being removed from a list. This was fixed by adding a Remove() method to the code where it destroys the object.
