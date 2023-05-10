@@ -1,0 +1,8 @@
+# Lots of new features!
+
+* Multi Object Editor
+Technically a returning feature from an older version of PA, however I feel I've added a lot more than what was in the original feature so it counts as a new feature. The Multi Object Editor window only shows up when you have multiple objects selected and allow you to modify said selected objects in a few different ways. You can change the editor layer, change the render depth, add / set a name, set autokill to current song time, cycle object type, swap each / toggle all lock / collapse state and sync object data to first selected object.
+
+* Go to Song Link
+This does already exist in the Arcade but not in the editor. So a button was added to the metadata editor that will take you to the link that you set.
+
