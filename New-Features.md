@@ -19,3 +19,10 @@ This window shows all the configurable settings the mod has to offer.
 * Compatibility with other mods
 
 If you have PlayerEditor, ObjectTags or CustomKeybinds some features will work with EditorManagement.
+
+* Settings Level Information
+
+The settings window now shows a bunch of information relating to the level that could help in optimizing levels.
+
+* Marker looping
+Markers can now be looped from an end position to a start position via the config settings.
