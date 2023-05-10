@@ -8,3 +8,6 @@ Position keyframes now have a Z axis, allowing the render depth of an object to 
 
 * Theme Object Colors
 For the longest time a theme's object color slots have been limited to 9 but with this mod that number has been increased to 18, allowing for a ton more creativity.
+
+* Scrolling Input Fields (Numbers)
+A pretty nice feature in the Legacy version of PA is the ability to scroll over an input field to increase / decrease the number. This feature has been extended to allow the number to increment by different amounts depending on what key is being held. Holding alt will divide the increase / decrease amount, holding ctrl will multiply the increase / decrease amount, holding shift (already existed in Legacy but this will work with the other keybinds) will increase both X and Y amounts, if there are multiple amounts.
