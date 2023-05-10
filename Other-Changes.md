@@ -11,3 +11,12 @@ For the longest time a theme's object color slots have been limited to 9 but wit
 
 * Scrolling Input Fields (Numbers)
 A pretty nice feature in the Legacy version of PA is the ability to scroll over an input field to increase / decrease the number. This feature has been extended to allow the number to increment by different amounts depending on what key is being held. Holding alt will divide the increase / decrease amount, holding ctrl will multiply the increase / decrease amount, holding shift (already existed in Legacy but this will work with the other keybinds) will increase both X and Y amounts, if there are multiple amounts.
+
+* Editor Layers
+In most versions of PA the editor layers only go up to 5 (recent versions it's 6) (+1 if you count the event layer) but now it goes as high as you'll need it to, allowing you to easily organize your timelines.
+
+* Render Depth
+Render Depth is usually limited to 0 - 30 but it will now go as high and as low as you want it to.
+
+* Origin Offset
+The buttons that origin offset uses are replaced with input fields much like everything else.
