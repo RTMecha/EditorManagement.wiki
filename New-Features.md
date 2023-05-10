@@ -11,3 +11,6 @@ If you're just looking for an object but can't find it in the timeline, you can 
 
 * Editor Preferences
 This window shows all the configurable settings the mod has to offer.
+
+* Compatibility with other mods
+If you have PlayerEditor, ObjectTags or CustomKeybinds some features will work with EditorManagement.
