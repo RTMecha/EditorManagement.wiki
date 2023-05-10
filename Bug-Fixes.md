@@ -17,3 +17,6 @@ Unlike normal timeline objects, prefab timeline objects could not be collapsed d
 
 * Instant Easing for Keyframes not so instant.
 Instant keyframes would actually go back by a SLIGHT amount and then VERY quickly jump to the position it's set to. Instead of doing this, the timing has been changed to be at the very end of the easing and the value no longer goes backwards.
+
+* Undo No Do
+In the editor, you could only undo / redo creating an object and changing editor layer. Now, you can undo / redo deleting objects.
