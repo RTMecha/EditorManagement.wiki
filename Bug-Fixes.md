@@ -17,7 +17,7 @@ When zooming in / out within the Object Timeline it wouldn't move the position t
 Creating a prefab and trying to name it something would only allow letters and numbers but no spaces where as creating a theme and trying to name it would only allow first letters to be capitals and no numbers and other symbols. Both can now be named anything that is acceptable as a name.
 *Tecnically not a bug, just a misstep
 
-* Prefab Timeline Objects not Collalpse-able
+* Prefab Timeline Objects not Collapse-able
 
 Unlike normal timeline objects, prefab timeline objects could not be collapsed despite there being data that could allow it to do so. So I fixed it and now you can clean up timelines that have prefabs that stretch into infinity.
 
